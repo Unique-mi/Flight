@@ -70,7 +70,7 @@ export default function FinanceRecordsPage() {
     });
 
     const [currentPage, setCurrentPage] = useState(1);
-    const [pageSize, setPageSize] = useState(10);
+    const [pageSize, setPageSize] = useState(8);
 
     const [isRefreshing, setIsRefreshing] = useState(false);
     const [refreshedAt, setRefreshedAt] = useState("--:--");

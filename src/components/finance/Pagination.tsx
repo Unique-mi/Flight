@@ -52,9 +52,9 @@ export default function Pagination({
                     onChange={(event) =>
                         onPageSizeChange(Number(event.target.value))
                     }
-                    className="rounded border border-[#383838] bg-[#171717] px-2 py-1.5 text-xs text-white outline-none focus:border-[#d7ff00]"
+                    className="rounded border border-[#383838] bg-[#171717] px-1 py-1 text-xs text-white outline-none focus:border-[#d7ff00]"
                 >
-                    <option value={10}>10</option>
+                    <option value={8}>8</option>
                     <option value={12}>12</option>
                 </select>
 

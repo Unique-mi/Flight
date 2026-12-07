@@ -4,7 +4,7 @@ import type { FinanceTableRow, FinanceSummaryItem } from "@/types/finance";
 export const creditLedgerEntries: FinanceTableRow[] = [
     {
         id: "1",
-        date: "16 Nov 13:07",
+        date: "16 Nov 12:07",
         reference: "LG-90455",
         agency: "Selam Travel & Tours",
         subAgent: "—",
@@ -30,7 +30,7 @@ export const creditLedgerEntries: FinanceTableRow[] = [
     },
     {
         id: "3",
-        date: "15 Nov 18:22",
+        date: "15 Nov 08:22",
         reference: "LG-90301",
         agency: "Selam Travel & Tours",
         subAgent: "Piassa Travel Point",
@@ -43,7 +43,7 @@ export const creditLedgerEntries: FinanceTableRow[] = [
     },
     {
         id: "4",
-        date: "15 Nov 14:05",
+        date: "15 Nov 04:05",
         reference: "LG-90266",
         agency: "Selam Travel & Tours",
         subAgent: "—",
@@ -69,7 +69,7 @@ export const creditLedgerEntries: FinanceTableRow[] = [
     },
     {
         id: "6",
-        date: "16 Nov 11:20",
+        date: "16 Nov 3:20",
         reference: "MC-0035",
         agency: "Abay Air Services",
         subAgent: "—",
@@ -82,7 +82,7 @@ export const creditLedgerEntries: FinanceTableRow[] = [
     },
     {
         id: "7",
-        date: "13 Nov 16:10",
+        date: "13 Nov 06:10",
         reference: "LG-90084",
         agency: "Abay Air Services",
         subAgent: "Airport Branch",
@@ -108,7 +108,7 @@ export const creditLedgerEntries: FinanceTableRow[] = [
     },
     {
         id: "9",
-        date: "11 Nov 14:25",
+        date: "11 Nov 07:25",
         reference: "LG-89980",
         agency: "Abay Air Services",
         subAgent: "—",
@@ -134,7 +134,7 @@ export const creditLedgerEntries: FinanceTableRow[] = [
     },
     {
         id: "11",
-        date: "09 Nov 13:40",
+        date: "09 Nov 04:40",
         reference: "LG-89865",
         agency: "Abay Air Services",
         subAgent: "—",
@@ -163,7 +163,7 @@ export const creditLedgerEntries: FinanceTableRow[] = [
 export const creditChangeLogs: FinanceTableRow[] = [
     {
         id: "1",
-        date: "16 Nov 14:20",
+        date: "16 Nov 04:20",
         reference: "CL-00125",
         agency: "Selam Travel & Tours",
         subAgent: "Meron Alemu",
@@ -218,7 +218,7 @@ export const creditChangeLogs: FinanceTableRow[] = [
 export const salesRecords: FinanceTableRow[] = [
     {
         id: "1",
-        date: "16 Nov 15:40",
+        date: "16 Nov 05:40",
         reference: "PNR XBQWYW",
         agency: "Selam Travel & Tours",
         subAgent: "Bole Branch Desk",
@@ -231,7 +231,7 @@ export const salesRecords: FinanceTableRow[] = [
     },
     {
         id: "2",
-        date: "16 Nov 14:20",
+        date: "16 Nov 04:20",
         reference: "PNR K7T2LM",
         agency: "Selam Travel & Tours",
         subAgent: "Piassa Travel Point",
@@ -244,7 +244,7 @@ export const salesRecords: FinanceTableRow[] = [
     },
     {
         id: "3",
-        date: "15 Nov 18:10",
+        date: "15 Nov 08:10",
         reference: "PNR AB7KLM",
         agency: "Abay Air Services",
         subAgent: "Airport Branch",
