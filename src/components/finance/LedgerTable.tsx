@@ -91,11 +91,7 @@ export default function LedgerTable({
                         records.map((record) => (
                             <tr
                                 key={record.id}
-                                className="
-                                    border-t border-[#222]
-                                    transition-colors duration-150
-                                    hover:bg-[#303414]
-                                "
+                                className="border-t border-[#222] transition-colors duration-150 hover:bg-[#303414]"
                             >
                                 {columns.map((column) => {
                                     const value = record[column.key];
